@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Designed and implemented an automated, serverless ETL data pipeline using AWS services to ingest, clean, transform, and aggregate CSV files stored in Amazon S3. The pipeline leverages AWS Lambda, AWS Glue, AWS Glue Crawlers, and Amazon Athena to build a structured data lake for analytics and querying.
+Designed and implemented an automated, serverless ETL data pipeline using AWS services to ingest, clean, transform, and aggregate data stored in Amazon S3. The pipeline leverages AWS Lambda, AWS Glue, AWS Glue Crawlers, and Amazon Athena to build a structured data lake for analytics and querying.
 
 ## Architecture & Workflow
 
