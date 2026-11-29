@@ -9,6 +9,9 @@ The pipeline also supports incremental data processing using AWS Glue Job Bookma
 
 ## Architecture & Workflow
 
+<img width="1536" height="1024" alt="Event-Driven AWS ETL Pipeline" src="https://github.com/user-attachments/assets/0727df22-9530-4b94-a09c-b7b94d57022e" />
+
+
 ### 1. Data Ingestion
 - CSV files are uploaded to the landing layer of an Amazon S3 bucket, serving as the initial data ingestion point for raw datasets.
 
